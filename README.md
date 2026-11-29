@@ -1,3 +1,26 @@
+# vine-notices
+
+## Application documentation baseline
+
+Community notice and meeting publication with public embeds.
+
+Repository: [jaymccray94/vine-notices](https://github.com/jaymccray94/vine-notices). Maintained by the repository maintainers for Vine Management; the change author and release operator own the update and verification evidence. [Start with the documentation index](docs/index.md).
+
+This personal repository is distinct from Blankcut/vine-notices (Notice Hub). Confirm which application serves a domain before changing production content.
+
+Local setup (use an isolated database and integration sandbox; see [development](docs/development.md) for prerequisites):
+
+```sh
+npm ci
+npm run dev
+```
+
+Required configuration names: [.env.example](.env.example). Never copy production credentials into examples. See [operations](docs/operations.md) for deployment verification and recovery, and [documentation policy](docs/documentation-policy.md) for the release definition of done.
+
+## Existing project reference
+
+The material below is retained for detail and history. Use the documentation index above for the current baseline and distinguish historical deployment instructions from verified runtime state.
+
 # VineAdmin Notices & Meetings
 
 FL-compliant HOA notice and meeting management application for Vine Management Group.

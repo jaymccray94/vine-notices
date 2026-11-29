@@ -1,0 +1,20 @@
+[
+  "AGENTS.md",
+  "CONTRIBUTING.md",
+  "SECURITY.md",
+  "docs/index.md",
+  "docs/product.md",
+  "docs/architecture.md",
+  "docs/development.md",
+  "docs/operations.md",
+  "docs/user-guide.md",
+  "docs/troubleshooting.md",
+  "docs/documentation-policy.md",
+  "docs/features/TEMPLATE.md",
+  "docs/decisions/TEMPLATE.md",
+  "docs/releases/TEMPLATE.md",
+  "docs/features/documentation-baseline.md",
+  ".github/pull_request_template.md",
+  ".github/ISSUE_TEMPLATE/documentation.yml",
+  ".github/workflows/documentation.yml"
+]

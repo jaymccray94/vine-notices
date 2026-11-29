@@ -1,0 +1,18 @@
+name: Documentation correction
+description: Report inaccurate or missing app guidance
+title: "docs: "
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Page and affected app version
+      description: Link the guide and give the observed version. Do not include secrets or private records.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Expected behavior and evidence
+      description: Describe the correction and a sanitized source or reproduction.
+    validations:
+      required: true

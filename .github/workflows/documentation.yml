@@ -22,5 +22,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Test documentation validator
+        run: node scripts/test-documentation.mts
       - name: Check documentation and release evidence
         run: node scripts/check-documentation.mts

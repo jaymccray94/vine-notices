@@ -1,0 +1,3 @@
+## Repository documentation requirements
+
+Read [docs/index.md](docs/index.md) before substantial changes. Update user behavior, roles, configuration, architecture and operations documentation in the same PR as the implementation. New integrations, permission changes, workflows and migrations require a feature design/plan/verification document; durable decisions require an ADR. Preserve platform-managed guidance blocks. Run `node scripts/check-documentation.mts`; follow [docs/documentation-policy.md](docs/documentation-policy.md). A green build is not deployment or live-user verification. Never put secrets or private customer evidence in documentation.
